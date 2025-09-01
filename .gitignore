@@ -187,6 +187,9 @@ app.log
 *.sqlite
 *.sqlite3
 
+# Configuration files with sensitive data
+config.yaml
+
 # Streamlit
 .streamlit/
 

@@ -1,0 +1,108 @@
+# Agnetic AI Configuration Example
+# Copy this file to config.yaml and update with your actual values
+
+environments:
+  production:
+    credentials:
+      password: your_production_password
+      username: your_production_username
+    url: https://your-production-url.com
+  staging:
+    credentials:
+      password: your_staging_password
+      username: your_staging_username
+    url: https://your-staging-url.com
+
+features:
+  ai_integration: true
+  jira_integration: false
+  mock_mode: false
+  openai_integration: false
+
+github:
+  access_token: YOUR_GITHUB_ACCESS_TOKEN_HERE
+  auth_method: Personal Access Token
+  default_branch: main
+  default_visibility: public
+
+jira:
+  api_token: your-jira-api-token
+  email: your.email@company.com
+  project_key: PROJ
+  server: https://your-company.atlassian.net
+
+models:
+  requirements:
+    capabilities:
+    - Natural language understanding
+    - Structured text extraction
+    - Multiple format support
+    description: Specialized in requirement parsing and analysis
+    name: llama2
+    size: base
+  test_automation:
+    capabilities:
+    - Code generation
+    - Framework expertise
+    - Best practices
+    description: Specialized in test script generation
+    name: llama2
+    size: base
+  test_design:
+    capabilities:
+    - Test case design
+    - Coverage analysis
+    - Priority assignment
+    description: Specialized in test case generation
+    name: llama2
+    size: base
+
+test:
+  browser: chromium
+  headless: true
+  retry_attempts: 2
+  timeout: 30000
+
+ui:
+  frameworks:
+  - Playwright
+  languages:
+  - Python
+  test_categories:
+    accessibility:
+      description: Accessibility compliance
+      icon: "♿"
+    api:
+      description: API endpoint testing
+      icon: "🔌"
+    boundary:
+      description: Boundary value testing
+      icon: "⚡"
+    edge_cases:
+      description: Edge case scenarios
+      icon: "🎯"
+    exploratory:
+      description: Unstructured testing
+      icon: "🔍"
+    functional:
+      description: Basic functionality tests
+      icon: "🔍"
+    integration:
+      description: Component integration tests
+      icon: "🔄"
+    negative:
+      description: Error handling and edge cases
+      icon: "❌"
+    performance:
+      description: Performance testing
+      icon: "⚡"
+    regression:
+      description: Regression testing
+      icon: "🔄"
+    security:
+      description: Security testing
+      icon: "🔒"
+    usability:
+      description: User experience testing
+      icon: "👥"
+  theme: light
