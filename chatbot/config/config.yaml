@@ -1,0 +1,135 @@
+# AI Configuration
+ai:
+  provider: "OpenAI"
+  auth_method: "Username/Password"
+  username: "smacgpt1@thinkpalm.info"
+  password: "Gpt$SM@c*457"
+  max_tokens: 2000
+  model_name: "gpt-4"
+  models:
+    Requirements Analysis: "gpt-4"
+    Test Design: "gpt-4"
+    Test Automation: "gpt-4"
+  temperature: 0.7
+
+# Feature Flags
+features:
+  ai_integration: true
+  jira_integration: false
+  mock_mode: false
+  openai_integration: true
+
+# Model Configurations
+models:
+  requirements:
+    name: "gpt-4"
+    size: "base"
+    description: "Specialized in requirement parsing and analysis"
+    capabilities:
+      - "Natural language understanding"
+      - "Structured text extraction"
+      - "Multiple format support"
+  
+  test_design:
+    name: "gpt-4"
+    size: "base"
+    description: "Specialized in test case generation"
+    capabilities:
+      - "Test case design"
+      - "Coverage analysis"
+      - "Priority assignment"
+  
+  test_automation:
+    name: "gpt-4"
+    size: "base"
+    description: "Specialized in test script generation"
+    capabilities:
+      - "Code generation"
+      - "Framework expertise"
+      - "Best practices"
+
+# OpenAI Specific Settings
+openai:
+  api_key: ""
+  model: "gpt-4"
+  fallback_model: "gpt-3.5-turbo"
+
+# Environment Configuration
+environments:
+  - dev
+  - staging
+  - prod
+
+# Test Configuration
+test:
+  browser: "chromium"
+  headless: true
+  timeout: 30000
+  retry_attempts: 2
+
+# Jira Integration Settings
+jira:
+  server: "https://your-company.atlassian.net"
+  email: "your.email@company.com"
+  api_token: "your-jira-api-token"
+  project_key: "PROJ"
+
+# UI Configuration
+ui:
+  theme: "light"
+  frameworks:
+    - "Playwright"
+    - "Selenium"
+  languages:
+    - "Python"
+    - "Java"
+  test_categories:
+    functional:
+      default_selected: true
+      description: "Core functionality verification"
+      icon: "✨"
+    security:
+      default_selected: false
+      description: "Security vulnerabilities and access control"
+      icon: "🔒"
+    performance:
+      default_selected: false
+      description: "Performance metrics and load handling"
+      icon: "⚡"
+    accessibility:
+      default_selected: false
+      description: "Accessibility standards compliance"
+      icon: "♿"
+    usability:
+      default_selected: false
+      description: "User experience and interface"
+      icon: "👤"
+    integration:
+      default_selected: false
+      description: "Integration points between components"
+      icon: "🔗"
+    api:
+      default_selected: false
+      description: "API endpoints and integrations"
+      icon: "🔌"
+    boundary:
+      default_selected: false
+      description: "Input boundaries and limit conditions"
+      icon: "🔲"
+    negative:
+      default_selected: false
+      description: "Invalid inputs and error handling"
+      icon: "❌"
+    regression:
+      default_selected: false
+      description: "Verify existing functionality"
+      icon: "🔄"
+    edge_cases:
+      default_selected: false
+      description: "Extreme and unusual scenarios"
+      icon: "🔄"
+    exploratory:
+      default_selected: false
+      description: "Free-form exploration and discovery"
+      icon: "🔍"
+
